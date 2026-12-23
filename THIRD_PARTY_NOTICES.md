@@ -1,7 +1,12 @@
 # B45 Labs | Library – Third-Party Notices
 
-**Last updated:** 2026-08-05
-**Applies to:** B45 Labs | Library 2.0.0 (Revit 2023, 2024, 2025, 2026, 2027 builds)
+**Last updated:** 2026-12-21
+**Applies to:** B45 Labs | Library 2.1.0 (Revit 2023, 2024, 2025, 2026, 2027 builds)
+
+> Revised on 2026-12-21 for version 2.1.0. The component list and versions below were
+> checked again against the files in the build output (R23 and R26 builds) and against the
+> PackageReference pins of the Library projects. Nothing changed in the shipped third-party
+> payload since the 2026-08-05 revision.
 
 > Revised on 2026-08-05 for the OpenMcdf packaging change. From the release that
 > follows v1.1.0, the Revit 2025 / 2026 / 2027 builds combine OpenMcdf into

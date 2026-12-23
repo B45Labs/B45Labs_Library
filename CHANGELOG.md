@@ -4,6 +4,80 @@ All notable changes to B45 Labs | Library are documented here.
 This project adheres to [Keep a Changelog](https://keepachangelog.com/) and
 [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] – 2026-12-22
+
+> A hint bar while you place, units that follow your family, Show in folder, and the same About Me
+> as Coordination.
+
+### Added
+
+- The Library shows a small hint bar over the drawing area while Revit waits for you to place a
+  family or a group: Click to place, Esc to finish, with a counter such as (2 of 3) when you
+  insert several families at once. It never takes a click or the keyboard, follows the light and dark
+  theme, and goes away the moment you press Esc.
+- Family Manager, Unlock Parameters shows and reads values in the family's units, so 10 on a
+  length in a metric family means 10 mm, not 10 feet. You can type a unit too, such as 10 cm. Keep
+  current leaves each type with its own value, and a value that cannot be applied is reported with
+  the reason and left as it was, formula included.
+- Item Details (right-click an item, Details) has a Show in folder button between Close and Open
+  model. It opens Explorer with the source file selected and keeps the details open.
+- Send Feedback is on the Help panel, and each message is marked with the product it came from.
+- About Me is the same as Coordination's, with the mascot Klash (a pocket robot with a B45 Labs
+  hard hat) and the mini games.
+- Tips & Tricks shows each product of the B45 Labs suite with an overview, its changelog and a See changelog button.
+- Join the waiting list for B45 Labs | Production from Plug-in Info or Tips & Tricks: leave your e-mail and we will tell you when it is out.
+
+### Improved
+
+- Every text box and dropdown shows what to type or choose, in all five languages, with the typing
+  cursor right before the tip. The cache setting shows its accepted range (1 to 24).
+- Compare Detail has the new window style: the Side by side, Swipe and Overlay selector slides to
+  the option you pick, and Previous and Next detail, zoom, Highlight and Changes each sit in one
+  rounded group whose highlight stays inside the outline.
+- Compare Detail shows what to type in the zoom percentage box, with the typing cursor right before
+  the tip, and its checkbox columns are centered.
+- The update popup opens over the Revit window and is rounded again. Plug-in Info has a new
+  layout: the version and update state of this plug-in, the B45 Labs suite with the state of each
+  product, and the release notes inside the window. The B45 Suite window offers B45 Labs | Connect
+  like the other products.
+- Cancel or Close is on the left and the confirming button on the right in every window. Text
+  buttons are pill shaped, tabs slide to the option you pick, checkbox columns stay centered and
+  uncut, and button groups, such as those in the large preview, keep their highlight inside the
+  outline.
+- The installer asks on every run whether to install for only you or for all users, updates
+  included.
+- Update links open only trusted B45 Labs pages.
+- The licence agreement (all five languages) and the privacy policy shown by the installer are
+  updated.
+- Progress bars now have the same look in every window.
+- In Plug-in Info, Release Notes now opens the product's changelog on the website and Check Updates opens the downloads.
+- If the product is installed only for you, choosing All users in the installer now replaces that installation and keeps your settings and data.
+
+### Fixed
+
+- The add-in's main and shared DLL files are now digitally signed. Some of them were not signed in the
+  previous release, which made Windows or security software warn about them.
+- Error reports no longer carry the text of Revit's error messages, and the same error is recorded
+  at most 5 times a day.
+- Messages on screen no longer replace a word that happens to match your Windows user name.
+- A game error closes only the game window and no longer closes Revit.
+- The Library tabs no longer show a count text such as "No materials loaded" when a tab is empty
+  (the empty state already says it), and the count text hides sooner on a narrow dock, so it no
+  longer sits on top of the Models and Library buttons.
+- Change Language and the three-choice dialogs no longer have an empty band on the right and at
+  the bottom.
+- The last page of the installer no longer shows a stray ampersand in Click Finish.
+- When the theme changes between light and dark while a window is open, the whole window now
+  follows. Before, part of it could keep the old background and leave text hard to read.
+- Windows Installed apps now shows the product's icon.
+- About Me: the hidden mascot and mini games are no longer cancelled by one key press too many, Shift or Caps Lock, and the mascot can be called again after Alt+F4.
+
+### Notes
+
+- Full support: Revit 2023, 2024, 2025, 2026 and 2027
+
+---
+
 ## [2.0.0] – 2026-11-15
 
 > A new glass look, tags, a search that reads inside your details, export and import of
